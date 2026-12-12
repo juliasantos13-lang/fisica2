@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c9a6e8 0%, #9882c4 100%);
+  color: #290d3b;
+}
+
+header {
+  background-color: #9882c4;
+  padding: 12px;
+  border-bottom: 2px solid #5c2d7e;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.menu button {
+  background-color: #fbf7fe;
+  color: #290d3b;
+  border: 1px solid #5c2d7e;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.menu button:hover {
+  background-color: #5c2d7e;
+  color: #fbf7fe;
+  border-color: #290d3b;
+}
+
+.caixa {
+  max-width: 800px;
+  background-color: #fbf7fe;
+  border: 2px solid #9882c4;
+  margin: 30px auto;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(41, 13, 59, 0.22);
+}
+
+h1, h2 {
+  margin-bottom: 12px;
+  color: #290d3b;
+}
+
+h3 {
+  margin-top: 18px;
+  margin-bottom: 8px;
+  color: #290d3b;
+}
+
+p, ul {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #5c2d7e;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.destaque-box {
+  background-color: #f3e8fc;
+  border-left: 5px solid #5c2d7e;
+  padding: 16px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.destaque-box h2 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.destaque-box p {
+  margin-bottom: 0;
+  color: #290d3b;
+}
+
+.formula {
+  background-color: #e9d8f7;
+  border: 1px solid #5c2d7e;
+  color: #290d3b;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 8px;
+  margin: 14px 0;
+}
+
+.secao {
+  display: none;
+}
+
+.secao.ativa {
+  display: block;
+}
+
+.imagem-grafico {
+  display: block;
+  max-width: 100%;
+  margin: 14px auto;
+  border-radius: 8px;
+  border: 2px solid #5c2d7e;
+}
+.sub-menu-graficos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 20px;
+}
+
+.sub-aba {
+  background-color: #f3e8fc;
+  color: #290d3b;
+  border: 1px solid #5c2d7e;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sub-aba.ativa,
+.sub-aba:hover {
+  background-color: #5c2d7e;
+  color: #fbf7fe;
+}
+
+.conteudo-grafico {
+  display: none;
+}
+
+.conteudo-grafico.ativa {
+  display: block;
+}
+video {
+  display: block;
+  margin: 20px auto; /* Centraliza o vídeo na horizontal */
+  width: 100%;
+  max-width: 320px;  /* Limita a largura para não ficar gigante */
+  border-radius: 10px;
+}
